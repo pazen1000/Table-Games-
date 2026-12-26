@@ -75,6 +75,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - Vor jedem Spiel im Hauptmenü Figurenhöhe in cm (Default 15 cm) und Bewegungsbudget 20–100 % in 10er-Schritten (Default 40 %) einstellen. Sprunghöhe und Laufgeschwindigkeit relativ zur Figurenhöhe skalieren; Wegbudget weiterhin relativ zur gesamten gewählten Spielfläche. Kamera, Kollision, Bodenschimmer und Animation entsprechend skalieren. Spielbarkeit bei extremen Größen prüfen.
 - Öffentlicher Upload/API-Key/Prompt weiterhin zurückgestellt; Map-Erstellungsworkflow zunächst für Patrick. Diese Beschlüsse ersetzen widersprechende ältere Vorgaben, übrige Anforderungen bleiben erhalten.
 
+- V0.12 beschlossen, noch nicht umgesetzt: Vollbild-Toggle für Touchgeräte, insbesondere iPad/iPhone; Fullscreen API per Nutzergeste soweit unterstützt, Zustandsanzeige synchronisieren. Für iOS ohne API-Unterstützung installierbare Home-Screen-Web-App mit Standalone-Modus, Anleitung im Menü; Safe Areas und dynamische Viewportgröße berücksichtigen. Keine Garantie für echtes Vollbild in Safari auf allen Geräten.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
