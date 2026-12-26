@@ -1,19 +1,23 @@
 # Table Games — Christmas Table
 
-## Aktueller Beschlussstand
-- Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen nur per Menü.
-- Erste Map: fotografierter Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; spätere Foto-Uploads, Map und Engine trennen.
-- 45 Sekunden pro Zug, 2 Steinschleuderschüsse, 5 LP; Sturz oder 0 LP scheidet aus. Rechts ein Joystick, links Toggle Bewegung/Schießen; Sprung, Ducken, Höhenregler, Flugbahn, Zugrichtung entgegen Schuss, Neutralzone bricht ab.
-- Kamera nah erhöht hinter aktiver Figur (ca. doppelte Avatarhöhe über Standfläche), folgt Laufrichtung, beim Aufziehen Augenperspektive exakt in Abschussrichtung; Zeitlupe während Steinflug; Tischkante und Boden sichtbar; CPU-Aktionen sichtbar.
-- Ein unregelmäßiger Meteoriteneinschlag ca. 20 × 20 cm pro vollständiger Runde, eine Runde vorher warnen. Permanente Löcher, physikalischer Verlust der Auflage, Kettenreaktionen. Kein linearer Randzerfall.
-- Heiße Flüssigkeit verursacht Schaden, kalte reduziert Haftung als Zielmechanik.
+## Aktueller Beschlussstand V0.6
+- Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen per Menü.
+- Map: Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; später Fotoimport und getrennte Map/Engine.
+- 45 Sekunden, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, Flach/Hoch-Regler, Flugbahn, Neutralzone bricht ab.
+- Bewegungskamera V0.5 um 20 % höher; Augenperspektive sofort im Schussmodus, folgt Abschussrichtung. Nahe Hindernisse transparent, physisch unverändert; Flugbahn markiert Kollision. Steinflug Zeitlupe.
+- Lebensbalken, Schadensanzeige; direkte Steine 2 LP, abgeprallt 1 LP; Umgebungsschaden energieabhängig, heiße Flüssigkeit schädigt, kalte soll rutschig sein.
+- Minimap Draufsicht, vollständige Pause, eigener Spieler und Gefahren/Geschenke sichtbar; Gegner global umschaltbar.
+- Pro vollständiger Runde ein angekündigter Meteorit ca. 20 × 20 cm, permanente Löcher, tödliche Einschlagzone, physikalische Kettenreaktionen.
+- Pro Spielerzug ein identisches Geschenk: zufälliger ausgeglichener Pool Heilung +2 LP oder Doppeltschaden für nächste zwei Schüsse. Faire erreichbare Positionen; max. vier als vorläufiges Balancing.
+- Bodenschimmer in Spielerfarbe: Radius Mensch 6 cm, CPU 12 cm.
+- CPU-Züge und Meteoriten feste seitliche Übersicht; Standard normal, optional vorspulen bis Mensch dran. KI bewegt sich, sucht Deckung/Geschenke, meidet Meteoriten, bevorzugt Menschen (Gewicht 3).
+- Ende beim letzten ausgeschiedenen Menschen oder einem verbleibenden Spieler, Rangliste nach Überleben, LP, Schaden bzw. Ausscheidungsreihenfolge.
+- Steine hinterlassen begehbare Splitter.
 
-## Implementierungsstand V0.5
-HTML mit Three.js/Cannon-es; vereinfachte Objekte, 5-cm-Tischkacheln, einfache KI und Flüssigkeitsflächen. Ducken nur visuell/Geschwindigkeit. Kamera ca. 12 cm über Standfläche, 10 cm hinter Avatar, Hindernisprüfung; Browserprüfung offen. Kalte Rutschphysik, echte Hohlräume, präzise Objektgeometrien und automatischer Fotoimport nicht bestätigt bzw. offen.
+## Implementierungsstand
+V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax geprüft, Browser/iOS und Deployment nicht verifiziert. KI-Zielwahl und sichere Geschenkpositionen heuristisch, keine vollständige Wegplanung; CPU-Spulen beschleunigt 8× statt sofortiger Simulation; Splitter statisch nach Steinablauf, keine echte Bruchsimulation; Meteoritenanimation vereinfacht; Transparenz anhand Nähe, Flugbahn per Strahlprüfung. Ducken weiterhin visuell/Geschwindigkeit, kalte Rutschphysik und Fotoimport offen. 
 
 ## Arbeitsweise
-Bei Änderungen zuerst diesen Beschlussstand und relevanten Code lesen; nur bei Bedarf ältere Details nachschlagen. README und CHANGELOG bei Änderungen pflegen. Beschlüsse, Implementierung und Tests getrennt halten.
+Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren, erst auf ausdrückliche Aufforderung Code, README und CHANGELOG aktualisieren. Beschlüsse, Implementierung und Tests trennen.
 
 Spiel: https://pazen1000.github.io/Table-Games-/
-
-V0.5: Augenperspektive beim Ziehen, Flugbahn ab tatsächlichem Abschusspunkt, Physikzeitlupe 35 % während frühem Steinflug (Reichweite unverändert), kontrastierende Tischseiten und Boden 75 cm tiefer. Browserprüfung offen.
