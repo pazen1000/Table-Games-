@@ -110,6 +110,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.16 Fehlerbericht: nach Sprung auf Objekt Bewegung blockiert bzw. Joystick erneut eingefroren; Sprungweite viel zu groß. Ursache noch unbestätigt. Vorschlag: bewährten Rapier Character Controller in separater Testszene evaluieren, robuste Bodenkontakte, Stufen, Gleiten, Landung, dynamische Treffer und Budgetverbrauch testen; keine ungetestete Migration. Bei 15 cm Figur vorläufig Laufgeschwindigkeit 0,65 m/s, Sprunghöhe 0,12 m, Sprunggravitation 6 m/s², Luftgeschwindigkeit max. 0,45 m/s, ebene Sprungweite ca. 0,18 m, Stufenhöhe 0,03 m. Relative Skalierung mit Figurenhöhe, Bewegungsbudget 40 % unverändert. Pointer-Lockup separat untersuchen. Werte und Enginewechsel noch abzustimmen; keine Spielcodeänderung.
 
+- V0.16 Physics Lab: separate Rapier WASM Character Controller Testseite gespeichert; 15 cm Kapsel, 17 cm Sprunghöhe (letzter Sliderstand als Testannahme), 6 m/s², 45 cm/s Luft, 65 cm/s Boden, 96 cm Budget, 3 cm Autostep. Statische Testobjekte; dynamischer Rückstoß und Integration in Spiel noch offen. CDN, Browser und Deployment nicht verifiziert. V0.15 bleibt Hauptspiel.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
