@@ -17,7 +17,13 @@
 ## Implementierungsstand
 V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax geprüft, Browser/iOS und Deployment nicht verifiziert. KI-Zielwahl und sichere Geschenkpositionen heuristisch, keine vollständige Wegplanung; CPU-Spulen beschleunigt 8× statt sofortiger Simulation; Splitter statisch nach Steinablauf, keine echte Bruchsimulation; Meteoritenanimation vereinfacht; Transparenz anhand Nähe, Flugbahn per Strahlprüfung. Ducken weiterhin visuell/Geschwindigkeit, kalte Rutschphysik und Fotoimport offen. 
 
+## Offene Entscheidungen und nächste Version
+- Keine neuen Änderungswünsche seit V0.6; Browser-/iOS-Test und Veröffentlichung noch zu prüfen.
+- Bekannte technische Restpunkte siehe Implementierungsstand. Nicht als erledigt behandeln.
+- Jeden neuen Änderungswunsch und jede offene Entscheidung unmittelbar hier dokumentieren, auch während der Konzeptphase. Status: offen, beschlossen, umgesetzt oder verworfen; bei Verwerfen Begründung erhalten.
+- Bei Versionsfreigabe alle seit der letzten Version gesammelten beschlossenen Änderungen abgleichen und umsetzen; offene oder nur teilweise umgesetzte Punkte bleiben erhalten. Erledigte Punkte mit Versionsreferenz in CHANGELOG übernehmen, erst dann aus der offenen Liste entfernen. Keine Anforderungen stillschweigend löschen.
+
 ## Arbeitsweise
-Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren, erst auf ausdrückliche Aufforderung Code, README und CHANGELOG aktualisieren. Beschlüsse, Implementierung und Tests trennen.
+Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
 Spiel: https://pazen1000.github.io/Table-Games-/
