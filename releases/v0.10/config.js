@@ -1,0 +1,2 @@
+export const config={turnDuration:45,health:10,shots:2,moveFraction:.4,run:1.38,duck:.60,cpu:1.14,angle:20,rangeFraction:.25,targetFPS:60};
+export function balance(map,fraction=config.moveFraction){let scale=map.referenceLength/2.4;return {scale,budget:map.referenceLength*fraction,range:map.referenceLength*config.rangeFraction,run:config.run*scale,duck:config.duck*scale,cpu:config.cpu*scale,avatarHeight:map.objectHeight*.5}}
