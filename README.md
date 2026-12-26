@@ -39,6 +39,9 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.9 beschlossen, noch nicht umgesetzt: bei Eliminierung kleine rein visuelle Explosion in Spielerfarbe an letzter Avatarposition, kurze Meldung „Spieler X ausgeschieden“, Lebensbalken und Bodenschimmer entfernen. Vorgeschlagene Dauer Effekt 0,7 s, Meldung 2 s. Im Schussmodus bei aktivem Doppeltschaden dezenter roter Bildschirmrahmen und kleine störungsfreie HUD-Anzeige „2× DAMAGE“ mit verbleibenden verstärkten Schüssen; nach Verbrauch ausblenden.
 
+- V0.9 beschlossen: Winkelregler entfernen; fester Abschusswinkel, nur Richtung und Zugkraft variabel, begrenzte maximale Reichweite zur Förderung von Bewegung und Deckung. Vorschlag 20° und 60 cm Reichweite, noch abzustimmen.
+- V0.9 offen: Bewegung pro 45-s-Zug auf ca. 40 % der Tischlänge (96 cm) ausrichten; widerspricht früherer Verdreifachung bei rein zeitbasierter Bewegung. Vorschlag: schnelle Bewegung mit separatem Wegbudget 96 cm pro Zug und HUD-Anzeige; alternativ Geschwindigkeit 2,13 cm/s ohne Budget. Entscheidung ausstehend; frühere Geschwindigkeitsanforderung nicht stillschweigend verwerfen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
