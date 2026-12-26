@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.4 — 2026-12-26
+- Nahe Schulterkamera: ca. doppelte Avatarhöhe über Standfläche, rund 10 cm Abstand nach hinten, Blick nach vorne und einfache Hindernisprüfung. Browserprüfung offen.
+
 ## V0.3 — 2026-12-26
 - Kamera näher und erhöht hinter der Figur; sichtbare Versionskennung im Startbildschirm. Browser-/iOS-Test und Veröffentlichung noch offen.
 
