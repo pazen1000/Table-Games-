@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.12 — 2026-12-26
+V0.12: Fullscreen-Toggle und Standalone-Manifest, Safe Areas, unabhängige Kamera-Wischgesten auf Canvas, Joystick-Pointer-ID, keine automatische horizontale Zielkameradrehung, Figurenhöhe 5–30 cm (Default 15), teilweise Skalierung von Körper/Kamera/Sprung/Laufen, Flüssigkeitsschaden 1 LP einmal je Pfütze. Syntax geprüft; iOS/Multitouch und Balancing nicht praktisch getestet. Fototexturen und originalgetreue Rekonstruktion, rechteckiger Map-Editor, große tödliche Flüssigkeitsflächen, vollständige Skalierung und räumliche Physikaktivierung weiterhin offen. Öffentlicher Upload/API weiterhin zurückgestellt.
+
 ## V0.11 — 2026-12-26
 V0.11: Meteoriten-Textmeldungen entfernt, Warnfläche pulsiert; Avatar-Ausrichtung beim Zielen ergänzt und Bewegungsschwelle reduziert; detailliertere prozedurale Thermoskanne, Flasche, Kranz, Kerzen, Lebkuchenhaus und Bäume; Schlafparameter und Transform-Updates ruhender Körper optimiert. Keine vollständige Fotorekonstruktion, keine räumliche Physikdeaktivierung; 60 FPS und Laufzeitprüfung offen.
 
