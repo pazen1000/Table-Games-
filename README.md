@@ -48,6 +48,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - Steuerung: Springen und Ducken links neben Modus-Toggle; rechts nur Joystick. Analoge Auslenkung steuert Laufgeschwindigkeit stufenlos; 96 cm Bewegungsbudget bleibt. Praktische Steuerbarkeit testen.
 - Bestehende offene Anforderungen und technische Restpunkte bleiben erhalten. Architekturumbau und Grafik noch nicht implementiert.
 
+- Neue UI-Anforderungen (beschlossen, noch nicht umgesetzt): Modus-Toggle zeigt unmittelbar und eindeutig den tatsächlich aktiven Zustand „Bewegen“ bzw. „Schießen“, inklusive visueller Unterscheidung. CPU-Vorspulbutton bei jedem Zustandswechsel und Spielerwechsel mit tatsächlichem Tempo synchronisieren; Standard Normaltempo, Beschriftung eindeutig als aktueller Zustand (Normaltempo / Vorspulen aktiv), keine veraltete Anzeige. Nutzer meldet inkonsistente Beschriftung nach erneutem CPU-Zug. Zentralen UI-State beim Architekturumbau berücksichtigen und Übergänge testen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
