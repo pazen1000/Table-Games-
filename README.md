@@ -27,6 +27,10 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - Jeden neuen Änderungswunsch und jede offene Entscheidung unmittelbar hier dokumentieren, auch während der Konzeptphase. Status: offen, beschlossen, umgesetzt oder verworfen; bei Verwerfen Begründung erhalten.
 - Bei Versionsfreigabe alle seit der letzten Version gesammelten beschlossenen Änderungen abgleichen und umsetzen; offene oder nur teilweise umgesetzte Punkte bleiben erhalten. Erledigte Punkte mit Versionsreferenz in CHANGELOG übernehmen, erst dann aus der offenen Liste entfernen. Keine Anforderungen stillschweigend löschen.
 
+- V0.7 weitere Punkte:
+  - Beschlossen: eigener Lebensbalken während eigenem Zug nicht über Avatar, sondern störungsfrei seitlich im HUD; fremde Lebensbalken bleiben sichtbar.
+  - Offen: neues Zielkonzept. Nutzer meldet Himmelblick bei hohem Abschusswinkel. Vorschlag: vertikale Kameraneigung vom Abschusswinkel entkoppeln, horizontal der Schussrichtung folgen, optional adaptiv herauszoomen, ersten Kollisionspunkt markieren. Augen- vs. Schulterperspektive noch abzustimmen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
