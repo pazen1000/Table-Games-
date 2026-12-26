@@ -112,6 +112,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.16 Physics Lab: separate Rapier WASM Character Controller Testseite gespeichert; 15 cm Kapsel, 17 cm Sprunghöhe (letzter Sliderstand als Testannahme), 6 m/s², 45 cm/s Luft, 65 cm/s Boden, 96 cm Budget, 3 cm Autostep. Statische Testobjekte; dynamischer Rückstoß und Integration in Spiel noch offen. CDN, Browser und Deployment nicht verifiziert. V0.15 bleibt Hauptspiel.
 
+- V0.16: Nutzer bewertet Physics Lab positiv; Integration der Rapier-Figurenphysik als nächster Schritt vorgesehen, dynamische Treffer weiterhin testen. Schießen in V0.15 laut Nutzer kaum bedienbar. Neuer Vorschlag: Kamera und horizontale Zielrichtung per freier Wischgeste, zentrales Fadenkreuz, rechter Joystick ausschließlich Zugkraft, Loslassen feuert, Neutralstellung bricht ab; fester Abschusswinkel bleibt, tatsächliche Flugbahn und Auftreffpunkt anzeigen. Unabhängige Multitouch-Pointer, keine automatische Kameradrehung. Separate Ziel-Testszene vor Integration; noch nicht umgesetzt.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
