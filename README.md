@@ -18,7 +18,11 @@
 V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax geprüft, Browser/iOS und Deployment nicht verifiziert. KI-Zielwahl und sichere Geschenkpositionen heuristisch, keine vollständige Wegplanung; CPU-Spulen beschleunigt 8× statt sofortiger Simulation; Splitter statisch nach Steinablauf, keine echte Bruchsimulation; Meteoritenanimation vereinfacht; Transparenz anhand Nähe, Flugbahn per Strahlprüfung. Ducken weiterhin visuell/Geschwindigkeit, kalte Rutschphysik und Fotoimport offen. 
 
 ## Offene Entscheidungen und nächste Version
-- Keine neuen Änderungswünsche seit V0.6; Browser-/iOS-Test und Veröffentlichung noch zu prüfen.
+- V0.7 – neue Anforderungen (beschlossen, noch nicht umgesetzt):
+  - Kamera: Beim Start und im Bewegungsmodus erhöhte Avatarperspektive; Toggle Schießen muss unmittelbar in Augenperspektive wechseln, niemals in Übersicht. Nutzer meldet falschen Wechsel in V0.6; Ursache prüfen.
+  - Steine dürfen intakte Tischplatte nicht durchtunneln; kontinuierliche Kollisionsprüfung bzw. geeignete Substeps. Durch echte Löcher und über Rand dürfen sie fallen. Nach fünf separaten Aufprallen zersplittern, Splitter bleiben begehbar am tatsächlichen letzten Aufprallort; Mehrfachkontakte desselben Aufpralls nicht mehrfach zählen.
+  - Tischoberfläche farblich deutlich von Umgebung/Boden absetzen; Tischkante und Löcher klar erkennbar.
+- Browser-/iOS-Test und Veröffentlichung weiterhin zu prüfen.
 - Bekannte technische Restpunkte siehe Implementierungsstand. Nicht als erledigt behandeln.
 - Jeden neuen Änderungswunsch und jede offene Entscheidung unmittelbar hier dokumentieren, auch während der Konzeptphase. Status: offen, beschlossen, umgesetzt oder verworfen; bei Verwerfen Begründung erhalten.
 - Bei Versionsfreigabe alle seit der letzten Version gesammelten beschlossenen Änderungen abgleichen und umsetzen; offene oder nur teilweise umgesetzte Punkte bleiben erhalten. Erledigte Punkte mit Versionsreferenz in CHANGELOG übernehmen, erst dann aus der offenen Liste entfernen. Keine Anforderungen stillschweigend löschen.
