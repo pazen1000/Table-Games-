@@ -29,7 +29,7 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.7 weitere Punkte:
   - Beschlossen: eigener Lebensbalken während eigenem Zug nicht über Avatar, sondern störungsfrei seitlich im HUD; fremde Lebensbalken bleiben sichtbar.
-  - Offen: neues Zielkonzept. Nutzer meldet Himmelblick bei hohem Abschusswinkel. Vorschlag: vertikale Kameraneigung vom Abschusswinkel entkoppeln, horizontal der Schussrichtung folgen, optional adaptiv herauszoomen, ersten Kollisionspunkt markieren. Augen- vs. Schulterperspektive noch abzustimmen.
+  - Beschlossen: Schulterperspektive mit adaptiver Zielkamera statt Augenperspektive im Schussmodus. Sofort beim Toggle wechseln; horizontal der Abschussrichtung folgen, vertikale Kameraneigung vom Abschusswinkel entkoppeln, adaptiv herauszoomen, damit Ziel und Flugbahn möglichst sichtbar bleiben; ersten Kollisionspunkt markieren. Eigener Lebensbalken nur im HUD.
 
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
