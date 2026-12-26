@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.10 — 2026-12-26
+V0.10: separate configuration, map population, character and visual modules; remaining physics, camera, AI and UI in engine.js. Movement budget menu 20–100%, analog movement, left jump/duck, synchronized toggles, six procedural character styles with basic limb animation, procedural wood and cup details. Only Christmas Table selectable. Not photorealistic; original photo reconstruction, GLB assets, full map-relative geometry/boundaries, full engine decomposition, advanced animation, map library/preview and runtime tests remain open. Public upload/API keys/prompt deferred by owner. 60 FPS target not measured.
+
 ## V0.9 — 2026-12-26
 - Fester Abschusswinkel 20°, begrenzte Zugkraft, nominelle Reichweite ca. 60 cm; Winkelregler entfernt.
 - Dreifache Laufgeschwindigkeit mit 96 cm Bewegungsbudget je Zug und HUD.
