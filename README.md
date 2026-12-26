@@ -114,6 +114,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.16: Nutzer bewertet Physics Lab positiv; Integration der Rapier-Figurenphysik als nächster Schritt vorgesehen, dynamische Treffer weiterhin testen. Schießen in V0.15 laut Nutzer kaum bedienbar. Neuer Vorschlag: Kamera und horizontale Zielrichtung per freier Wischgeste, zentrales Fadenkreuz, rechter Joystick ausschließlich Zugkraft, Loslassen feuert, Neutralstellung bricht ab; fester Abschusswinkel bleibt, tatsächliche Flugbahn und Auftreffpunkt anzeigen. Unabhängige Multitouch-Pointer, keine automatische Kameradrehung. Separate Ziel-Testszene vor Integration; noch nicht umgesetzt.
 
+- V0.16 Shooting Lab gespeichert: separate Touch-Testseite mit freier Wischkamera, unabhängigem vertikalem Zugkraftregler, Neutralabbruch, festem 20°-Winkel, gemeinsamer ballistischer Vorschau und Flugberechnung, statischen Trefferzielen, Trefferzähler und FPS. Fadenkreuz zeigt Blickrichtung, nicht ballistischen Auftreffpunkt. Keine Abpraller oder dynamische Objektphysik in Lab; Browser/Deployment und Integration offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
