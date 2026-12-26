@@ -1,5 +1,11 @@
 # Changelog
 
+## V0.8 — 2026-12-26
+- Tisch-Rendering und Kollisionskörper gebündelt, Splitter instanziert, Schlafzustände, 120-Hz-Physik mit zusätzlicher Stein-Strahlprüfung.
+- Flugbahn/LP-Texturen gecacht, adaptive Renderauflösung, FPS-Anzeige.
+- Sichtfreistellung entlang Avatar und Flugbahn, Laufgeschwindigkeit verdoppelt.
+- Syntax geprüft; iOS, tatsächliche FPS, Kollisionsverhalten und Deployment offen.
+
 ## V0.7 — 2026-12-26
 - Adaptive Schulterkamera statt Ego-Perspektive, Blickneigung entkoppelt, Auftreffpunkt markiert.
 - Eigene LP seitlich im HUD, fremde Balken über Figuren.
