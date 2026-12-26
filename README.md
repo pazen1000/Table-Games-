@@ -39,6 +39,15 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - Offen: automatisches Zugende nach zwei Schüssen nicht entschieden; bisheriges Verhalten bleibt.
 - Dauerhaft 60 FPS als Ziel; reale Messung offen. Alle bisherigen technischen Restpunkte bleiben bestehen.
 
+## V0.10/V0.11 – Architektur und Grafik (beschlossen, noch nicht umgesetzt)
+- Universelle modulare Engine; zentrale Konfiguration, getrennte Physik, Kampf, Kamera, Steuerung, KI, Rundenlogik, Renderer/Performance, Map-Verwaltung und UI. Three.js/Cannon-es zunächst behalten, GitHub Pages und versionierte Releases beibehalten.
+- Map-Schnittstelle mit JSON-Metadaten, separaten visuellen GLB/glTF-Assets, einfachen Kollisionskörpern, Material-/Masse-/Gefahreneigenschaften. Erste Christmas Table Map aus neun Nutzerfotos, Maße 240 × 100 cm. V0.10 Architektur, V0.11 fotorealistische Map.
+- Später einmalige KI-Map-Generierung per Menü/Fotoupload, Anbieter-/Modellauswahl und persönliche API-Keys anderer Spieler; keine Keys im öffentlichen Repo oder Release. Sichere Backend-Anbindung für dauerhafte Schlüsselverwaltung; kein KI-Aufruf im normalen Spiel. Generierte Maps persistent speichern, wieder auswählbar; zunächst lokale IndexedDB-Bibliothek vorgeschlagen, später Cloud/Teilen. Anbieter- und 3D-Generierungspipeline noch zu konkretisieren.
+- Charaktere: kleine menschliche Figuren mit normaler Kleidung; Menschen süß/fancy, auswählbare Charaktere; CPU schurkig, eher graue/dunkle Kleidung. Keine Selfie-Uploads. Gemeinsames Skelett, Animationen für Gehen/Rennen, Ducken, Sprung/Landung, Zielen/Schießen und Treffer; Geschwindigkeit an Bewegung koppeln. Sechs kosmetische Charaktere als Vorschlag, keine spielerischen Vorteile.
+- Keine Echtzeitschatten zunächst. 60 FPS haben Vorrang, adaptive visuelle Qualität; Physik und Fairness erhalten.
+- Steuerung: Springen und Ducken links neben Modus-Toggle; rechts nur Joystick. Analoge Auslenkung steuert Laufgeschwindigkeit stufenlos; 96 cm Bewegungsbudget bleibt. Praktische Steuerbarkeit testen.
+- Bestehende offene Anforderungen und technische Restpunkte bleiben erhalten. Architekturumbau und Grafik noch nicht implementiert.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
