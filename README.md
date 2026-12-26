@@ -29,6 +29,11 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - V0.8 umgesetzt im Code: Tischflächen als Instanzen und zusammengefasste rechteckige Kollisionskörper, Neubau nach Einschlag; Splitter instanziert; 120-Hz-Schritte plus Stein-Strahlprüfung, Schlafzustände, gecachte Flugbahn und LP-Texturen, adaptive Pixelauflösung, FPS-Anzeige, Sichtstrahlen zur Flugbahn/Avatar/Ziel, Bewegung Mensch 46/20 cm/s, CPU 38 cm/s. Syntax geprüft. Laufzeitprofiling, iOS-FPS, Kollisionsgenauigkeit (Strahlprüfung ist keine vollständige Kugel-CCD), Sichtfreistellung und Deployment noch offen. Weitere LOD-/Effektoptimierung bei Bedarf.
 - Dauerhaftes Ziel: flüssige 60 FPS; adaptive visuelle Vereinfachungen insbesondere außerhalb des Sichtfelds erlaubt, relevante Physik und Fairness erhalten. Bewegung mindestens doppelt so schnell wie V0.7.
 
+## Release-Prozess (verbindlich)
+- Jede Version erhält eine unveränderliche Kopie unter releases/vX.Y/index.html; index.html bleibt der aktuelle Stand.
+- GitHub Pages über einen expliziten GitHub-Actions-Workflow veröffentlichen (Settings → Pages → Source: GitHub Actions). Connector-Commits lösen branchbasierte Pages-Builds möglicherweise nicht aus.
+- Workflow manuell per Run workflow starten, falls Push keinen Lauf auslöst. Erst nach erfolgreichem Deployment und Prüfung der öffentlichen Versionskennung den Link als spielbereit melden. 404 oder alte Version sind offene Deploymentfehler, keine erledigte Veröffentlichung.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
