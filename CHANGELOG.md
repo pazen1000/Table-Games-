@@ -1,5 +1,12 @@
 # Changelog
 
+## V0.6 — 2026-12-26
+- Modusabhängige Ego-Kamera, höhere Bewegungskamera, nahe Hindernisse transparent, Kollisionsvorschau.
+- 10 LP, Balken, Treffer- und Umgebungsschäden, Geschenkboni.
+- Pausierbare Minimap, Gegnerfilter, farbige Bodenschimmer.
+- Seitliche Zuschauerkamera, Meteoritenanimation, tödliche Einschlagzone, CPU-Vorspulen und taktische Heuristik, Rangliste.
+- Begehbare Steinsplitter. JS-Syntax geprüft; Browserprüfung offen. CPU-Vorspulen 8×, Wegplanung und Effekte vereinfacht.
+
 ## V0.5 — 2026-12-26
 - Augenperspektive beim Aufziehen entlang Abschussrichtung und Winkel, eigener Avatar ausgeblendet.
 - Steinflug in Physikzeitlupe (35 %), Flugbahnvorschau am Abschusspunkt.
