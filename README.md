@@ -1,6 +1,6 @@
 # Table Games — Christmas Table
 
-## Aktueller Beschlussstand V0.11
+## Aktueller Beschlussstand V0.12
 - Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen per Menü.
 - Map: Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; später Fotoimport und getrennte Map/Engine.
 - 45 Sekunden, 96 cm Bewegungsbudget, Laufgeschwindigkeit Mensch 138/60 cm/s, CPU 114 cm/s, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, fester Winkel 20°, variable Zugkraft, nominelle Reichweite ca. 60 cm, Flugbahn, Neutralzone bricht ab.
@@ -15,6 +15,8 @@
 - Steine prallen bis zu fünfmal auf und hinterlassen begehbare Splitter; intakte Tischplatte darf nicht durchtunnelt werden. Helle Tischplatte und kontrastierende Kanten.
 
 ## Implementierungsstand
+V0.12: Fullscreen-Toggle und Standalone-Manifest, Safe Areas, unabhängige Kamera-Wischgesten auf Canvas, Joystick-Pointer-ID, keine automatische horizontale Zielkameradrehung, Figurenhöhe 5–30 cm (Default 15), teilweise Skalierung von Körper/Kamera/Sprung/Laufen, Flüssigkeitsschaden 1 LP einmal je Pfütze. Syntax geprüft; iOS/Multitouch und Balancing nicht praktisch getestet. Fototexturen und originalgetreue Rekonstruktion, rechteckiger Map-Editor, große tödliche Flüssigkeitsflächen, vollständige Skalierung und räumliche Physikaktivierung weiterhin offen. Öffentlicher Upload/API weiterhin zurückgestellt.
+
 V0.11: Meteoriten-Textmeldungen entfernt, Warnfläche pulsiert; Avatar-Ausrichtung beim Zielen ergänzt und Bewegungsschwelle reduziert; detailliertere prozedurale Thermoskanne, Flasche, Kranz, Kerzen, Lebkuchenhaus und Bäume; Schlafparameter und Transform-Updates ruhender Körper optimiert. Keine vollständige Fotorekonstruktion, keine räumliche Physikdeaktivierung; 60 FPS und Laufzeitprüfung offen.
 
 V0.10: separate configuration, map population, character and visual modules; remaining physics, camera, AI and UI in engine.js. Movement budget menu 20–100%, analog movement, left jump/duck, synchronized toggles, six procedural character styles with basic limb animation, procedural wood and cup details. Only Christmas Table selectable. Not photorealistic; original photo reconstruction, GLB assets, full map-relative geometry/boundaries, full engine decomposition, advanced animation, map library/preview and runtime tests remain open. Public upload/API keys/prompt deferred by owner. 60 FPS target not measured.
