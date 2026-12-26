@@ -87,6 +87,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - CPU: aktives taktisches Verhalten statt statischer Positionen. Deckung anhand tatsächlicher Sicht-/Schusslinien bewerten, erreichbare Positionen planen, Gegner flankieren, Geschenke nutzen, Gefahren meiden, nach Schüssen Deckung suchen, sofern Zeit/Budget verbleiben. Gleiche Regeln wie Menschen, bevorzugte Angriffe auf Menschen beibehalten. Verhalten praktisch testen.
 - Noch nicht umgesetzt; ältere offene Anforderungen bleiben erhalten.
 
+- V0.14 beschlossen: Direkttreffer abhängig von relativer Schussdistanz 3 LP im Nahbereich, 2 LP mittlere Distanz, 1 LP Fernbereich. Rückstoß ebenfalls distanzabhängig, im Nahbereich deutlich stärker; zwei gute Nahschüsse sollen Gegner nahe Loch/Rand hinausschleudern können. Vorschlag: Distanzzonen 0–25 %, 25–65 %, 65–100 % der nominellen Reichweite; Rückstoß kontinuierlich interpolieren und Aufprallgeschwindigkeit berücksichtigen. Abpraller schwächer, Doppeltschaden multipliziert LP-Schaden; Rückstoßbonus separat balancieren. Mensch/CPU gleiche Regeln, Figurmasse berücksichtigen. Noch nicht umgesetzt, praktische Tests erforderlich.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
