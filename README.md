@@ -102,6 +102,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.15 beschlossen: eigenständige Avatar-Sprungphysik mit reduzierter effektiver Schwerkraft während des Sprungs, unabhängig von Stein- und Objektphysik. Kontrollierbare horizontale Bewegung in der Luft, zuverlässige Landung auf Objektoberflächen, Bodenkontaktprüfung statt bloßer Vertikalgeschwindigkeit, kein unbeabsichtigter Mehrfachsprung. Ziel zunächst Sprunghöhe 1,5–2 Figurenhöhen, effektive Sprunggravitation ca. 40–50 % der normalen Gravitation als Balancingvorschlag; Sprungimpuls passend berechnen. Bewegungsbudget auch in der Luft beachten, Mensch und CPU gleich behandeln; Kollisions- und Landetests auf Tassen, Kannen und anderen Objekten. Noch nicht umgesetzt.
 
+- V0.15 Grafik/Performance: hochwertige Charakterdetails auf tatsächlich sichtbare nahe Figuren konzentrieren; Frustum-Culling, distanz-/bildschirmgrößenabhängige LOD und reduzierte Animationsupdates für entfernte/verdeckte Figuren. Minimap ausschließlich vereinfachte 2D-Symbole, keine detaillierten 3D-Modelle; Übersichtskamera ebenfalls reduzierte LOD. Spielphysik, Treffer und Fairness unabhängig von Sichtbarkeit erhalten. 60 FPS Ziel; noch nicht umgesetzt.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
