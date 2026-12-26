@@ -116,6 +116,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.16 Shooting Lab gespeichert: separate Touch-Testseite mit freier Wischkamera, unabhängigem vertikalem Zugkraftregler, Neutralabbruch, festem 20°-Winkel, gemeinsamer ballistischer Vorschau und Flugberechnung, statischen Trefferzielen, Trefferzähler und FPS. Fadenkreuz zeigt Blickrichtung, nicht ballistischen Auftreffpunkt. Keine Abpraller oder dynamische Objektphysik in Lab; Browser/Deployment und Integration offen.
 
+- Nutzer bestätigt Shooting Lab V0.16 positiv. Zielsteuerung aus dem Lab als freigegebene Referenz für Integration übernehmen: unabhängige Wischkamera und vertikaler Kraftregler, Neutralabbruch, konsistente Flugbahn. Auch Physics Lab positiv bewertet. Beide Konzepte bei nächster ausdrücklicher Versionsfreigabe zusammenführen; dynamische Treffer, Objektphysik, Touch-Übergänge und FPS prüfen. Grafik-Backlog bleibt offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
