@@ -91,6 +91,10 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.14 beschlossen: alle tödlichen Spielweltgrenzen (Außenkante, tatsächliche Meteoritenlöcher, tödliche Flüssigkeitsflächen) konsistent mit leuchtend grüner, dezent animierter Plasma-Masse markieren. Plasma unterhalb der begehbaren Oberfläche bzw. entlang der tatsächlichen Grenze, keine scheinbar begehbare graue Kreisfläche; zerstörte Holzkanten erhalten. Angekündigte Einschläge bleiben orange, erst nach Einschlag grün. Minimap entsprechend kennzeichnen. Günstiger Shader/gebündelte Geometrie ohne Echtzeitlicht, 60 FPS priorisieren. Noch nicht umgesetzt.
 
+## Grafikpipeline – neuer Beschluss
+- Standard für neue Maps: Fotoanalyse, Objektinventar, automatische Suche nach möglichst ähnlichen hochwertigen frei nutzbaren 3D-Assets (Poly Haven, ambientCG, weitere lizenzgeprüfte Quellen), Anpassung von Farbe, Maßstab, Position und Material. Keine Einzelgenerierung durch Patrick erforderlich. Individuelle Rekonstruktion nur bei fehlenden passenden Assets.
+- Wiederverwendbarer Asset-Katalog mit Quelle, Lizenz, Attribution, Modell, Texturen, LOD und getrennten Kollisionskörpern, Masse und Material. Bevorzugt CC0; keine unklaren Weiterverbreitungsrechte. Grafikziel 8/10 als subjektives Abnahmekriterium; 60 FPS auf Touchgeräten messen. Separate Grafik-Testszene vor Integration; V0.14-Spielmechanik-Backlog erhalten. Noch keine Assets beschafft oder Testszene erstellt.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
