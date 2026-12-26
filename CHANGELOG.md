@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.13 — 2026-12-26
+V0.13: photographic wood sample (96px), local author boundary editor with four image corners and metric JSON export, lethal rectangular bounds and optional map liquid zones, additional avatar-relative projectile offsets and spatial sleep optimization. No large liquid zone on Christmas Table. Editor export not automatically integrated into arbitrary maps; full photo object reconstruction, full map-relative physics, high-quality assets, runtime/iOS and 60 FPS verification remain open. No public AI upload/API.
+
 ## V0.12 — 2026-12-26
 V0.12: Fullscreen-Toggle und Standalone-Manifest, Safe Areas, unabhängige Kamera-Wischgesten auf Canvas, Joystick-Pointer-ID, keine automatische horizontale Zielkameradrehung, Figurenhöhe 5–30 cm (Default 15), teilweise Skalierung von Körper/Kamera/Sprung/Laufen, Flüssigkeitsschaden 1 LP einmal je Pfütze. Syntax geprüft; iOS/Multitouch und Balancing nicht praktisch getestet. Fototexturen und originalgetreue Rekonstruktion, rechteckiger Map-Editor, große tödliche Flüssigkeitsflächen, vollständige Skalierung und räumliche Physikaktivierung weiterhin offen. Öffentlicher Upload/API weiterhin zurückgestellt.
 
