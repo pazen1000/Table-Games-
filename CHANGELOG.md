@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.17 — 2026-12-26
+V0.17: default avatar 4 cm, menu 3–30 cm; independent run speed 65/130/200 cm/s default 130, CPU same, budget unchanged; fixed projectile size and avatar mass for knockback consistency; additional procedural cutlery and cookies; visible impact ring and vertical beam. Syntax checked; actual movement, impact prediction, small avatar collision and FPS unverified. External graphics assets remain open.
+
 ## V0.16 — 2026-12-26
 V0.16: integrated independent swipe aim and vertical pull control, crosshair, lab power curve; Rapier capsule controller used for movement collision queries against synchronized Cannon bodies, Cannon remains dynamic simulation including jumps and impacts. Hybrid integration differs from standalone Physics Lab; runtime, jump landing, touch and FPS tests outstanding. No graphics upgrade. Both labs retained.
 
