@@ -1,6 +1,6 @@
 # Table Games — Christmas Table
 
-## Aktueller Beschlussstand V0.10
+## Aktueller Beschlussstand V0.11
 - Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen per Menü.
 - Map: Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; später Fotoimport und getrennte Map/Engine.
 - 45 Sekunden, 96 cm Bewegungsbudget, Laufgeschwindigkeit Mensch 138/60 cm/s, CPU 114 cm/s, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, fester Winkel 20°, variable Zugkraft, nominelle Reichweite ca. 60 cm, Flugbahn, Neutralzone bricht ab.
@@ -15,6 +15,8 @@
 - Steine prallen bis zu fünfmal auf und hinterlassen begehbare Splitter; intakte Tischplatte darf nicht durchtunnelt werden. Helle Tischplatte und kontrastierende Kanten.
 
 ## Implementierungsstand
+V0.11: Meteoriten-Textmeldungen entfernt, Warnfläche pulsiert; Avatar-Ausrichtung beim Zielen ergänzt und Bewegungsschwelle reduziert; detailliertere prozedurale Thermoskanne, Flasche, Kranz, Kerzen, Lebkuchenhaus und Bäume; Schlafparameter und Transform-Updates ruhender Körper optimiert. Keine vollständige Fotorekonstruktion, keine räumliche Physikdeaktivierung; 60 FPS und Laufzeitprüfung offen.
+
 V0.10: separate configuration, map population, character and visual modules; remaining physics, camera, AI and UI in engine.js. Movement budget menu 20–100%, analog movement, left jump/duck, synchronized toggles, six procedural character styles with basic limb animation, procedural wood and cup details. Only Christmas Table selectable. Not photorealistic; original photo reconstruction, GLB assets, full map-relative geometry/boundaries, full engine decomposition, advanced animation, map library/preview and runtime tests remain open. Public upload/API keys/prompt deferred by owner. 60 FPS target not measured.
 
 V0.9: Spielcode und unveränderliche Release-Datei gespeichert; Deployment und Browsertest noch zu prüfen.
@@ -61,7 +63,7 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - Nächste Version, beschlossen: Avatar blickt in tatsächliche Laufrichtung und beim Zielen in Abschussrichtung; Kamera folgt. Deutlich realistischere, anhand Originalfotos erkennbare Gegenstände und menschliche Charaktere; visuelle Geometrie getrennt von einfachen Kollisionskörpern. Physikoptimierung durch räumliche Aktivierung und Schlafzustände außerhalb Bewegungs-/Schussradius plus Sicherheitsbereich; bewegte Objekte, Meteoriten, Flüssigkeiten und Kettenreaktionen bleiben unabhängig vom Sichtfeld aktiv. 60 FPS priorisieren; tatsächliche Messung erforderlich. Keine Echtzeitschatten. Noch nicht umgesetzt.
 
-- Nächste Version, beschlossen: störende Meteoriten-Textmeldungen vollständig entfernen (Ankündigung und Einschlag). Farbige Warnfläche, Minimap-Markierung und Einschlaganimation bleiben erhalten. Noch nicht umgesetzt.
+- V0.11: Meteoriten-Textmeldungen entfernt; praktische Prüfung offen.
 
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
