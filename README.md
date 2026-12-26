@@ -65,6 +65,9 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.11: Meteoriten-Textmeldungen entfernt; praktische Prüfung offen.
 
+- Nächste Version: Touch-first Multitouch-Kamera, unabhängiger zweiter Finger auf freier Spielfläche dreht Perspektive horizontal/vertikal sowohl beim Bewegen als auch Schießen; Joystick und Zugkraft bleiben unabhängig, keine unbeabsichtigte Schussauslösung, Blickneigung begrenzen. Zielrichtung und Flugbahn konsistent halten. Noch nicht umgesetzt.
+- Grafik: Nutzer fordert erkennbare Rekonstruktion des konkreten fotografierten Tisches und seiner Gegenstände, nicht weitere generische Primitive. Asset-Pipeline mit fotografischen Texturen, individuellen 3D-Modellen, komprimierten GLB-Assets, einfachen Kollisionskörpern und LOD prüfen; Originalbilder und ggf. zusätzliche Ansichten erforderlich. 60 FPS weiterhin Ziel, nicht nachgewiesen. Noch offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
