@@ -1,5 +1,10 @@
 # Changelog
 
+## V0.5 — 2026-12-26
+- Augenperspektive beim Aufziehen entlang Abschussrichtung und Winkel, eigener Avatar ausgeblendet.
+- Steinflug in Physikzeitlupe (35 %), Flugbahnvorschau am Abschusspunkt.
+- Kontrastierende Tischkanten und sichtbarer Boden. Browserprüfung offen.
+
 ## V0.4 — 2026-12-26
 - Nahe Schulterkamera: ca. doppelte Avatarhöhe über Standfläche, rund 10 cm Abstand nach hinten, Blick nach vorne und einfache Hindernisprüfung. Browserprüfung offen.
 
