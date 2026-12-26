@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.14 — 2026-12-26
+V0.14: eye camera with 360-degree joystick aim and wider swipe pitch; run/CPU speed increased 1.82×; distance-based 3/2/1 LP and knockback; improved CPU cover scoring via raycasts (not full pathfinding); green plasma below table and holes. Syntax checked, runtime and deployment unverified. External licensed asset procurement and photorealistic graphics NOT implemented; all remaining requirements retained. Green liquid zones and full map scaling remain incomplete.
+
 ## V0.13 — 2026-12-26
 V0.13: photographic wood sample (96px), local author boundary editor with four image corners and metric JSON export, lethal rectangular bounds and optional map liquid zones, additional avatar-relative projectile offsets and spatial sleep optimization. No large liquid zone on Christmas Table. Editor export not automatically integrated into arbitrary maps; full photo object reconstruction, full map-relative physics, high-quality assets, runtime/iOS and 60 FPS verification remain open. No public AI upload/API.
 
