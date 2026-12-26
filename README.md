@@ -1,9 +1,9 @@
 # Table Games — Christmas Table
 
-## Aktueller Beschlussstand V0.8
+## Aktueller Beschlussstand V0.9
 - Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen per Menü.
 - Map: Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; später Fotoimport und getrennte Map/Engine.
-- 45 Sekunden, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, Flach/Hoch-Regler, Flugbahn, Neutralzone bricht ab.
+- 45 Sekunden, 96 cm Bewegungsbudget, Laufgeschwindigkeit Mensch 138/60 cm/s, CPU 114 cm/s, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, fester Winkel 20°, variable Zugkraft, nominelle Reichweite ca. 60 cm, Flugbahn, Neutralzone bricht ab.
 - Bewegungskamera V0.5 um 20 % höher; adaptive Schulterperspektive sofort im Schussmodus, folgt horizontal der Abschussrichtung, Zoom und Höhe abhängig von Flugbahn, vertikale Blickrichtung entkoppelt. Nahe und sichtverdeckende Hindernisse transparent, physisch unverändert; Flugbahn markiert Kollision. Steinflug Zeitlupe.
 - Eigene LP seitlich im HUD, fremde Lebensbalken, Schadensanzeige; direkte Steine 2 LP, abgeprallt 1 LP; Umgebungsschaden energieabhängig, heiße Flüssigkeit schädigt, kalte soll rutschig sein.
 - Minimap Draufsicht, vollständige Pause, eigener Spieler und Gefahren/Geschenke sichtbar; Gegner global umschaltbar.
@@ -15,6 +15,7 @@
 - Steine prallen bis zu fünfmal auf und hinterlassen begehbare Splitter; intakte Tischplatte darf nicht durchtunnelt werden. Helle Tischplatte und kontrastierende Kanten.
 
 ## Implementierungsstand
+V0.9: Spielcode und unveränderliche Release-Datei gespeichert; Deployment und Browsertest noch zu prüfen.
 V0.8: Performance- und Sichtoptimierungen implementiert, Syntax geprüft, reale FPS nicht gemessen.
 V0.7: JavaScript-Syntax geprüft; praktische Kamera-, Physik- und iOS-Tests offen.
 V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax geprüft, Browser/iOS und Deployment nicht verifiziert. KI-Zielwahl und sichere Geschenkpositionen heuristisch, keine vollständige Wegplanung; CPU-Spulen beschleunigt 8× statt sofortiger Simulation; Splitter statisch nach Steinablauf, keine echte Bruchsimulation; Meteoritenanimation vereinfacht; Transparenz anhand Nähe, Flugbahn per Strahlprüfung. Ducken weiterhin visuell/Geschwindigkeit, kalte Rutschphysik und Fotoimport offen. 
@@ -34,13 +35,9 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - GitHub Pages über einen expliziten GitHub-Actions-Workflow veröffentlichen (Settings → Pages → Source: GitHub Actions). Connector-Commits lösen branchbasierte Pages-Builds möglicherweise nicht aus.
 - Workflow manuell per Run workflow starten, falls Push keinen Lauf auslöst. Erst nach erfolgreichem Deployment und Prüfung der öffentlichen Versionskennung den Link als spielbereit melden. 404 oder alte Version sind offene Deploymentfehler, keine erledigte Veröffentlichung.
 
-- V0.9 beschlossen, noch nicht umgesetzt: Bewegungsgeschwindigkeit gegenüber V0.8 erneut verdreifachen (Mensch normal 1,38 m/s, geduckt 0,60 m/s; CPU 1,14 m/s als vorläufige entsprechende Skalierung). Kollisionssicherheit und Steuerbarkeit testen.
-- V0.9 offen: Nutzer beginnt Anforderung mit „Sobald ich meine zwei Würfe gemacht habe“; klären, ob automatisches Zugende oder weitere Bewegung gewünscht ist.
-
-- V0.9 beschlossen, noch nicht umgesetzt: bei Eliminierung kleine rein visuelle Explosion in Spielerfarbe an letzter Avatarposition, kurze Meldung „Spieler X ausgeschieden“, Lebensbalken und Bodenschimmer entfernen. Vorgeschlagene Dauer Effekt 0,7 s, Meldung 2 s. Im Schussmodus bei aktivem Doppeltschaden dezenter roter Bildschirmrahmen und kleine störungsfreie HUD-Anzeige „2× DAMAGE“ mit verbleibenden verstärkten Schüssen; nach Verbrauch ausblenden.
-
-- V0.9 beschlossen: Winkelregler entfernen; fester Abschusswinkel, nur Richtung und Zugkraft variabel, begrenzte maximale Reichweite zur Förderung von Bewegung und Deckung. Vorschlag 20° und 60 cm Reichweite, noch abzustimmen.
-- V0.9 offen: Bewegung pro 45-s-Zug auf ca. 40 % der Tischlänge (96 cm) ausrichten; widerspricht früherer Verdreifachung bei rein zeitbasierter Bewegung. Vorschlag: schnelle Bewegung mit separatem Wegbudget 96 cm pro Zug und HUD-Anzeige; alternativ Geschwindigkeit 2,13 cm/s ohne Budget. Entscheidung ausstehend; frühere Geschwindigkeitsanforderung nicht stillschweigend verwerfen.
+- V0.9 umgesetzt: fester Winkel 20°, reduzierte Zugkraft/Reichweite ca. 60 cm (Abpraller können darüber hinaus gelangen), schnelle Bewegung mit 96 cm Wegbudget und HUD, Eliminierungspartikel/Meldung, roter Rahmen und 2× DAMAGE im Schussmodus. Syntax geprüft; praktische Tests von Reichweite, Wegbudget, CPU-Taktik und Effekten offen.
+- Offen: automatisches Zugende nach zwei Schüssen nicht entschieden; bisheriges Verhalten bleibt.
+- Dauerhaft 60 FPS als Ziel; reale Messung offen. Alle bisherigen technischen Restpunkte bleiben bestehen.
 
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
