@@ -59,6 +59,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - Spielfläche bei Map-Erstellung explizit auswählen: KI schlägt große geeignete Bereiche vor (Raum, Tisch, Sofa, Teppich); natürliche/künstliche tödliche Grenzen oder begrenzende Wände klar unterscheiden und visualisieren. Gesamte gewählte Spielwelt = 100 %. Bewegungsbudget im Menü 20–100 % in Zehnerschritten, Standard 40 %, für Mensch und CPU gleich; Referenzweg bei komplexen Maps sinnvoll kalibrieren.
 - Keine automatische Nutzung von Patricks ChatGPT-Konto durch das veröffentlichte Spiel.
 
+- Nächste Version, beschlossen: Avatar blickt in tatsächliche Laufrichtung und beim Zielen in Abschussrichtung; Kamera folgt. Deutlich realistischere, anhand Originalfotos erkennbare Gegenstände und menschliche Charaktere; visuelle Geometrie getrennt von einfachen Kollisionskörpern. Physikoptimierung durch räumliche Aktivierung und Schlafzustände außerhalb Bewegungs-/Schussradius plus Sicherheitsbereich; bewegte Objekte, Meteoriten, Flüssigkeiten und Kettenreaktionen bleiben unabhängig vom Sichtfeld aktiv. 60 FPS priorisieren; tatsächliche Messung erforderlich. Keine Echtzeitschatten. Noch nicht umgesetzt.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
