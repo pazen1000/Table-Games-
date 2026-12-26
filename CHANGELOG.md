@@ -1,5 +1,11 @@
 # Changelog
 
+## V0.9 — 2026-12-26
+- Fester Abschusswinkel 20°, begrenzte Zugkraft, nominelle Reichweite ca. 60 cm; Winkelregler entfernt.
+- Dreifache Laufgeschwindigkeit mit 96 cm Bewegungsbudget je Zug und HUD.
+- Eliminierungspartikel und Meldung; dezenter roter Rahmen und 2× DAMAGE bei Bonus.
+- Syntax geprüft; Browserprüfung offen. Automatisches Zugende nach zwei Schüssen weiterhin offen.
+
 ## V0.8 — 2026-12-26
 - Tisch-Rendering und Kollisionskörper gebündelt, Splitter instanziert, Schlafzustände, 120-Hz-Physik mit zusätzlicher Stein-Strahlprüfung.
 - Flugbahn/LP-Texturen gecacht, adaptive Renderauflösung, FPS-Anzeige.
