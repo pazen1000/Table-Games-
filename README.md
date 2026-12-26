@@ -1,6 +1,6 @@
 # Table Games — Christmas Table
 
-## Aktueller Beschlussstand V0.14
+## Aktueller Beschlussstand V0.15
 - Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen per Menü.
 - Map: Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; später Fotoimport und getrennte Map/Engine.
 - 45 Sekunden, 96 cm Bewegungsbudget, Laufgeschwindigkeit Mensch 138/60 cm/s, CPU 114 cm/s, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, fester Winkel 20°, variable Zugkraft, nominelle Reichweite ca. 60 cm, Flugbahn, Neutralzone bricht ab.
@@ -15,6 +15,8 @@
 - Steine prallen bis zu fünfmal auf und hinterlassen begehbare Splitter; intakte Tischplatte darf nicht durchtunnelt werden. Helle Tischplatte und kontrastierende Kanten.
 
 ## Implementierungsstand
+V0.15: joystick capture reset on turn/mode/menu/blur/cancel, budget exhausted indicator, mobile zoom gesture prevention and reset view, avatar-only jump gravity 4 m/s² and target height twice avatar height, ground ray check and basic CPU jump. Syntax checked; iOS, landing and actual FPS not tested. High-quality character assets, LOD and external asset procurement remain open; no visual quality upgrade claimed.
+
 V0.14: eye camera with 360-degree joystick aim and wider swipe pitch; run/CPU speed increased 1.82×; distance-based 3/2/1 LP and knockback; improved CPU cover scoring via raycasts (not full pathfinding); green plasma below table and holes. Syntax checked, runtime and deployment unverified. External licensed asset procurement and photorealistic graphics NOT implemented; all remaining requirements retained. Green liquid zones and full map scaling remain incomplete.
 
 V0.13: photographic wood sample (96px), local author boundary editor with four image corners and metric JSON export, lethal rectangular bounds and optional map liquid zones, additional avatar-relative projectile offsets and spatial sleep optimization. No large liquid zone on Christmas Table. Editor export not automatically integrated into arbitrary maps; full photo object reconstruction, full map-relative physics, high-quality assets, runtime/iOS and 60 FPS verification remain open. No public AI upload/API.
