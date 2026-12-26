@@ -1,5 +1,11 @@
 # Changelog
 
+## V0.7 — 2026-12-26
+- Adaptive Schulterkamera statt Ego-Perspektive, Blickneigung entkoppelt, Auftreffpunkt markiert.
+- Eigene LP seitlich im HUD, fremde Balken über Figuren.
+- Helle Tischplatte und kontrastierende Seiten.
+- Kleinere Physikschritte, zusätzliche Prüfung gegen Tisch-Tunneling, fünf getrennte Aufpralle als Splitterauslöser; Ruhe-/Zeitfallback. Browserprüfung offen.
+
 ## V0.6 — 2026-12-26
 - Modusabhängige Ego-Kamera, höhere Bewegungskamera, nahe Hindernisse transparent, Kollisionsvorschau.
 - 10 LP, Balken, Treffer- und Umgebungsschäden, Geschenkboni.
