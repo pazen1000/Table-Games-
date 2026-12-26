@@ -81,6 +81,12 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.12 beschlossen, noch nicht umgesetzt: Vollbild-Toggle für Touchgeräte, insbesondere iPad/iPhone; Fullscreen API per Nutzergeste soweit unterstützt, Zustandsanzeige synchronisieren. Für iOS ohne API-Unterstützung installierbare Home-Screen-Web-App mit Standalone-Modus, Anleitung im Menü; Safe Areas und dynamische Viewportgröße berücksichtigen. Keine Garantie für echtes Vollbild in Safari auf allen Geräten.
 
+## V0.14 – neue Anforderungen
+- Schussmodus: Augenperspektive erneut vorsehen, diesmal freie unmittelbare horizontale 360°-Blick-/Zielkorrektur per Joystick und deutlich größerer vertikaler Blickbereich per Wischgeste; keine Kopplung der Kameraneigung an festen Abschusswinkel, keine verzögerte Rückkopplung. Zugkraft und Neutralabbruch erhalten. Konkrete Gestenlogik und Sichtfreistellung testen.
+- Bewegung: Nutzer meldet zu langsame Bewegung bzw. weniger als erwartete 40 % der Map pro Zug. Tatsächliche Wegstrecke, Budgetverbrauch, Reibung, Eingabe und Zeitlupe prüfen; Geschwindigkeit erhöhen, konfiguriertes Wegbudget zuverlässig nutzbar machen. Standard 40 % bleibt; konkrete Geschwindigkeit nach Messung kalibrieren.
+- CPU: aktives taktisches Verhalten statt statischer Positionen. Deckung anhand tatsächlicher Sicht-/Schusslinien bewerten, erreichbare Positionen planen, Gegner flankieren, Geschenke nutzen, Gefahren meiden, nach Schüssen Deckung suchen, sofern Zeit/Budget verbleiben. Gleiche Regeln wie Menschen, bevorzugte Angriffe auf Menschen beibehalten. Verhalten praktisch testen.
+- Noch nicht umgesetzt; ältere offene Anforderungen bleiben erhalten.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
