@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.15 — 2026-12-26
+V0.15: joystick capture reset on turn/mode/menu/blur/cancel, budget exhausted indicator, mobile zoom gesture prevention and reset view, avatar-only jump gravity 4 m/s² and target height twice avatar height, ground ray check and basic CPU jump. Syntax checked; iOS, landing and actual FPS not tested. High-quality character assets, LOD and external asset procurement remain open; no visual quality upgrade claimed.
+
 ## V0.14 — 2026-12-26
 V0.14: eye camera with 360-degree joystick aim and wider swipe pitch; run/CPU speed increased 1.82×; distance-based 3/2/1 LP and knockback; improved CPU cover scoring via raycasts (not full pathfinding); green plasma below table and holes. Syntax checked, runtime and deployment unverified. External licensed asset procurement and photorealistic graphics NOT implemented; all remaining requirements retained. Green liquid zones and full map scaling remain incomplete.
 
