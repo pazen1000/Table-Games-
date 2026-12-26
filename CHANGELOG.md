@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.16 — 2026-12-26
+V0.16: integrated independent swipe aim and vertical pull control, crosshair, lab power curve; Rapier capsule controller used for movement collision queries against synchronized Cannon bodies, Cannon remains dynamic simulation including jumps and impacts. Hybrid integration differs from standalone Physics Lab; runtime, jump landing, touch and FPS tests outstanding. No graphics upgrade. Both labs retained.
+
 ## V0.15 — 2026-12-26
 V0.15: joystick capture reset on turn/mode/menu/blur/cancel, budget exhausted indicator, mobile zoom gesture prevention and reset view, avatar-only jump gravity 4 m/s² and target height twice avatar height, ground ray check and basic CPU jump. Syntax checked; iOS, landing and actual FPS not tested. High-quality character assets, LOD and external asset procurement remain open; no visual quality upgrade claimed.
 
