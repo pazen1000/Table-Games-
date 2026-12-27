@@ -152,6 +152,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - Graphics 09: Multitouch Orbit/Zoom/Pan und nähere Figurenansicht im Lab; Nutzer wünscht futuristische spacige menschliche Helden und Schurken statt normaler Kleidung. Konzeptbilder getrennt von rigged 3D-Assets; finale Modelle noch offen. Deployment und Touch-Test offen.
 
+- Graphics 11 Character Studio: GLB-Import, Modellauswahl, Animationen, Größeneinstellung und Nahansicht mit Multitouch. Bild 2 als freigegebene Designreferenz; finale futuristische Helden und Schurken noch nicht als 3D-Assets verfügbar. Soldier nur technisches Referenzmodell. Deployment und Laufzeit offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
