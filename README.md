@@ -130,6 +130,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 - CPU grundlegend verbessern: tatsächliche ballistische Kollisionsprüfung vor jedem Schuss, keine Schüsse durch blockierende Objekte auf Spieler; absichtliche Zerstörung von Deckung als separate Taktik. Wegplanung um Hindernisse, erreichbare Deckung, Flankieren, Sprünge, Geschenke, Gefahren meiden; bei Stillstand neu planen, nach Schüssen Restbudget für Deckung nutzen. Gleiche Regeln wie Mensch, bevorzugte menschliche Ziele beibehalten. Tests mit blockierten Sichtlinien und mehreren Hindernissen erforderlich.
 - Noch nicht umgesetzt; keine Versionsveröffentlichung ohne Freigabe.
 
+- V0.18 Physics Lab separat erstellt: 4 cm Figur, einstellbare Höhe, Sprunghöhe 12 cm, Gravitation 2 m/s², Lufttempo 45 cm/s als Testdefaults; Regler, Joystick, Sprung, visuelles Ducken mit reduziertem Tempo, kleine und große Testhindernisse. Laufgeschwindigkeit 260 cm/s, 96 cm Budget. Browser/Deployment und tatsächliche Bedienung ungetestet; Hauptspiel unverändert.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
