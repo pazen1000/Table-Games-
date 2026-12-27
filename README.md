@@ -154,6 +154,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - Graphics 11 Character Studio: GLB-Import, Modellauswahl, Animationen, Größeneinstellung und Nahansicht mit Multitouch. Bild 2 als freigegebene Designreferenz; finale futuristische Helden und Schurken noch nicht als 3D-Assets verfügbar. Soldier nur technisches Referenzmodell. Deployment und Laufzeit offen.
 
+- Charaktere: Nutzer bestätigt Michelle aus Graphics 12 als Qualitätsreferenz für alle weiteren menschlichen Figuren; Bild 2 bleibt futuristische Designrichtung. Michelle Samba Dance für Spielintro erhalten. Vor Spielbeginn jeden teilnehmenden Charakter einzeln mit eigener Tanzanimation präsentieren; menschliche Spieler wählen/bestätigen Namen, CPU-Namen automatisch vergeben (Vorschlag), erst nach Abschluss aller Vorstellungen und Bestätigungen Spiel starten. Intro ohne laufende Spielzeit; Animationen und Modelllizenzen prüfen. Noch nicht implementiert, keine neue Version ohne Freigabe.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
