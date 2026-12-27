@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.18 — 2026-12-27
+V0.18: doubled ground speeds, approved 20/4/25 jump parameters, object structure damage ×3 and fragments, extra mine with manual or round-end detonation and 2×2 tile removal, CPU ballistic shot checks and replanning heuristic. Syntax checked only; runtime, destruction balance, mine placement, AI navigation, FPS and deployment unverified. Full pathfinding, progressive fracture geometry and high quality graphics remain open.
+
 ## V0.17 — 2026-12-26
 V0.17: default avatar 4 cm, menu 3–30 cm; independent run speed 65/130/200 cm/s default 130, CPU same, budget unchanged; fixed projectile size and avatar mass for knockback consistency; additional procedural cutlery and cookies; visible impact ring and vertical beam. Syntax checked; actual movement, impact prediction, small avatar collision and FPS unverified. External graphics assets remain open.
 
