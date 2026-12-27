@@ -23,6 +23,7 @@ jobs:
           mkdir -p public
           cp index.html public/
           if [ -d releases ]; then cp -r releases public/; fi
+          if [ -d graphics-lab ]; then cp -r graphics-lab public/; test -f public/graphics-lab/index.html; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
