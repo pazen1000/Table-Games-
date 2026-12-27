@@ -1,0 +1,42 @@
+[
+  {
+    "id": "plastic_thermos",
+    "query": "Plastic Thermos",
+    "height": 0.29,
+    "x": -0.52,
+    "z": -0.18
+  },
+  {
+    "id": "tea_set_01",
+    "query": "Tea Set 01",
+    "height": 0.11,
+    "x": 0.35,
+    "z": 0.22
+  },
+  {
+    "id": "wooden_bowl_02",
+    "query": "Wooden Bowl 02",
+    "height": 0.065,
+    "x": 0.65,
+    "z": -0.2
+  },
+  {
+    "id": "wooden_spoon",
+    "query": "Wooden Spoon",
+    "height": 0.025,
+    "x": -0.25,
+    "z": 0.3
+  },
+  {
+    "id": "croissant",
+    "query": "Croissant",
+    "height": 0.05,
+    "x": 0.1,
+    "z": -0.2
+  },
+  {
+    "id": "wooden_table_02",
+    "query": "Wooden Table 02",
+    "table": true
+  }
+]
