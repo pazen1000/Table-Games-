@@ -134,6 +134,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.18 verbindliche Sprungparameter nach Nutzerauswahl: bei Standardfigur 4 cm Sprunghöhe 20 cm, effektive Sprunggravitation 4 m/s², horizontales Lufttempo maximal 25 cm/s (ersetzt vorherigen Vorschlag 90 cm/s). Theoretische Flugzeit 0,632 s und Reichweite 15,8 cm auf gleicher Höhe. Horizontale Steuerung während des Sprungs, Wegbudget und normale Objekt-/Steinphysik erhalten. Bei anderer Figurengröße Sprunghöhe proportional skalieren; Integration noch offen.
 
+- V0.18 beschlossen: zusätzlich zu zwei Steinschleuderschüssen eine platzierbare, abschießbare Mine als Spielmechanik. Erster Schuss platziert Mine am Auftreffpunkt, erneute Schussbetätigung im Minenmodus detoniert sie; andernfalls automatische Detonation am Ende der vollständigen Spielrunde. Zerstört ca. 10 × 10 cm Spielfläche, permanentes Loch mit grüner Plasmamarkierung, betroffene Figuren können hineinfallen, Gegenstände verlieren Unterstützung. Vorschlag: eine Mine je Spielerzug, gleiche Regeln für CPU, sichtbare Mine und markierte Gefahrenfläche, separate Munitionsanzeige, keine zusätzlichen Steinschüsse verbrauchen. Detonationsreihenfolge und Skalierung für andere Maps testen. Noch nicht umgesetzt.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
