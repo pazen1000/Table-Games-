@@ -20,3 +20,5 @@ try{await addModel('https://threejs.org/examples/models/gltf/Michelle.glb','Mich
 renderer.shadowMap.needsUpdate=true;let last=performance.now(),avg=16.7,quality=1,check=last;function tick(now){requestAnimationFrame(tick);avg=.95*avg+.05*(now-last);last=now;controls.update();for(let mixer of mixers)mixer.update(Math.min(.05,avg/1000));if(mixers.length)renderer.shadowMap.needsUpdate=true;if(now-check>2000){check=now;quality=Math.max(.55,Math.min(1,quality+(avg>19?-.1:avg<16.8?.05:0)));renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)*quality);document.getElementById('fps').textContent=Math.round(1000/avg)+' FPS · '+renderer.info.render.triangles+' Dreiecke'}renderer.render(scene,camera)}requestAnimationFrame(tick);onresize=()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)};
 </script></html>
 <!-- Redeploy Graphics 06 -->
+
+<!-- Redeploy GL15 -->
