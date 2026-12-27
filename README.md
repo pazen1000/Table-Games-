@@ -1,6 +1,6 @@
 # Table Games — Christmas Table
 
-## Aktueller Beschlussstand V0.17
+## Aktueller Beschlussstand V0.18
 - Browsergame, GitHub Pages, lokale rundenbasierte Mehrspielerpartie, 2–8 Menschen/CPU insgesamt, Standard 1+3. Einstellungen per Menü.
 - Map: Esstisch 240 × 100 cm, vereinfachte 3D-Objekte; später Fotoimport und getrennte Map/Engine.
 - 45 Sekunden, 96 cm Bewegungsbudget, Laufgeschwindigkeit Mensch 138/60 cm/s, CPU 114 cm/s, 2 Steinschleuderschüsse pro Zug, 10 LP. Sturz oder 0 LP scheidet aus. Rechts Joystick, links Toggle; Sprung, Ducken, fester Winkel 20°, variable Zugkraft, nominelle Reichweite ca. 60 cm, Flugbahn, Neutralzone bricht ab.
@@ -15,6 +15,8 @@
 - Steine prallen bis zu fünfmal auf und hinterlassen begehbare Splitter; intakte Tischplatte darf nicht durchtunnelt werden. Helle Tischplatte und kontrastierende Kanten.
 
 ## Implementierungsstand
+V0.18: doubled ground speeds, approved 20/4/25 jump parameters, object structure damage ×3 and fragments, extra mine with manual or round-end detonation and 2×2 tile removal, CPU ballistic shot checks and replanning heuristic. Syntax checked only; runtime, destruction balance, mine placement, AI navigation, FPS and deployment unverified. Full pathfinding, progressive fracture geometry and high quality graphics remain open.
+
 V0.17: default avatar 4 cm, menu 3–30 cm; independent run speed 65/130/200 cm/s default 130, CPU same, budget unchanged; fixed projectile size and avatar mass for knockback consistency; additional procedural cutlery and cookies; visible impact ring and vertical beam. Syntax checked; actual movement, impact prediction, small avatar collision and FPS unverified. External graphics assets remain open.
 
 V0.16: integrated independent swipe aim and vertical pull control, crosshair, lab power curve; Rapier capsule controller used for movement collision queries against synchronized Cannon bodies, Cannon remains dynamic simulation including jumps and impacts. Hybrid integration differs from standalone Physics Lab; runtime, jump landing, touch and FPS tests outstanding. No graphics upgrade. Both labs retained.
