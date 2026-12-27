@@ -132,6 +132,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.18 Physics Lab separat erstellt: 4 cm Figur, einstellbare Höhe, Sprunghöhe 12 cm, Gravitation 2 m/s², Lufttempo 45 cm/s als Testdefaults; Regler, Joystick, Sprung, visuelles Ducken mit reduziertem Tempo, kleine und große Testhindernisse. Laufgeschwindigkeit 260 cm/s, 96 cm Budget. Browser/Deployment und tatsächliche Bedienung ungetestet; Hauptspiel unverändert.
 
+- V0.18 verbindliche Sprungparameter nach Nutzerauswahl: bei Standardfigur 4 cm Sprunghöhe 20 cm, effektive Sprunggravitation 4 m/s², horizontales Lufttempo maximal 25 cm/s (ersetzt vorherigen Vorschlag 90 cm/s). Theoretische Flugzeit 0,632 s und Reichweite 15,8 cm auf gleicher Höhe. Horizontale Steuerung während des Sprungs, Wegbudget und normale Objekt-/Steinphysik erhalten. Bei anderer Figurengröße Sprunghöhe proportional skalieren; Integration noch offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
