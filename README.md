@@ -138,6 +138,10 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - V0.18 beschlossen: zusätzlich zu zwei Steinschleuderschüssen eine platzierbare, abschießbare Mine als Spielmechanik. Erster Schuss platziert Mine am Auftreffpunkt, erneute Schussbetätigung im Minenmodus detoniert sie; andernfalls automatische Detonation am Ende der vollständigen Spielrunde. Zerstört ca. 10 × 10 cm Spielfläche, permanentes Loch mit grüner Plasmamarkierung, betroffene Figuren können hineinfallen, Gegenstände verlieren Unterstützung. Vorschlag: eine Mine je Spielerzug, gleiche Regeln für CPU, sichtbare Mine und markierte Gefahrenfläche, separate Munitionsanzeige, keine zusätzlichen Steinschüsse verbrauchen. Detonationsreihenfolge und Skalierung für andere Maps testen. Noch nicht umgesetzt.
 
+## Graphics Lab – Bite Size Town
+- Bite Size Town ist verbindliche visuelle Referenz (10/10). Separate Grafikentwicklung, V0.18 bleibt unverändert. Professionelle Assets, PBR, HDR, animierte Miniaturmenschen, 4 cm Standardgröße, Touch-first und 60 FPS Ziel. Keine weiteren rein prozeduralen Grafikiterationen als Ersatz für hochwertige Assets.
+- Erster Meilenstein: separate interaktive Grafik-Testszene mit öffentlich verfügbaren CC0-Modellen und HDR-Beleuchtung; Quellen und Lizenzen dokumentieren, tatsächliche Downloads und mobile Performance prüfen. Noch keine Freigabe zur Integration in Hauptspiel.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
