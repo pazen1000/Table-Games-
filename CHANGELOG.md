@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.19 — 2026-12-27
+V0.19 integration preview: V0.18 gameplay retained; Michelle eight shared-model color variants, Soldier, sequential name-confirmation intro with available dance/idle clips, GLTF props mapped to existing physics bodies, wood material from table asset, HDR and shadows. Only selected props replaced; no full room reconstruction, unique dances, verified clothing masks, full tactical AI, phase optimization or standalone Rapier migration. Runtime and deployment unverified; fallback assets possible.
+
 ## V0.18 — 2026-12-27
 V0.18: doubled ground speeds, approved 20/4/25 jump parameters, object structure damage ×3 and fragments, extra mine with manual or round-end detonation and 2×2 tile removal, CPU ballistic shot checks and replanning heuristic. Syntax checked only; runtime, destruction balance, mine placement, AI navigation, FPS and deployment unverified. Full pathfinding, progressive fracture geometry and high quality graphics remain open.
 
