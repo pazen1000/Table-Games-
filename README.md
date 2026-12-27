@@ -148,6 +148,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - Christmas Table Grafikreferenz: Tischplatte aus matt geöltem Kirschholz, 240 × 100 cm. Fotografisches Kirschholz-PBR-Material bevorzugen, warme rötlich-braune natürliche Maserung, dezente Reflexionen, keine glänzende Lackoberfläche. Noch nicht umgesetzt.
 
+- Graphics 06: Asset-Download nutzt explizite API-Abhängigkeits-URLs vor relativen Pfaden, protokolliert fehlerhafte URLs, prüft Farbtexturen und lädt separate Holz-PBR-Texturen. Lokaler Ladepfad in graphics06.html. Graphics 05 Screenshot: 0 texturierte Materialien, 15 Ersatzfarben, HDR/Schatten sichtbar, 60 FPS; Workflow 152 meldete sechs HTTP 404. V6 Download/Rendering noch unbestätigt; Hauptspiel unverändert.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
