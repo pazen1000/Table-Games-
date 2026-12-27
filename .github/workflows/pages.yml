@@ -24,6 +24,9 @@ jobs:
           cp index.html public/
           if [ -d releases ]; then cp -r releases public/; fi
           if [ -d graphics-lab ]; then cp -r graphics-lab public/; test -f public/graphics-lab/index.html; fi
+      - name: Fetch graphics assets and textures
+        continue-on-error: true
+        run: python3 public/graphics-lab/fetch_assets.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
