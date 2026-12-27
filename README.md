@@ -158,6 +158,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - Charakterauswahl auf acht menschliche Charaktere inklusive Michelle erweitern. Sieben zusätzliche hochwertige texturierte, animierbare menschliche Modelle mit individuellen futuristischen Outfits, sympathischen schelmischen Gesichtern und eigenen Signature Dances. Keine primitiven Ersatzfiguren. Beschaffung und Lizenzprüfung offen.
 
+- GL14 Nutzer-Test fehlgeschlagen: nur Michelle und Soldier laden (2/9); alle sieben externen Avatar-Studio-URLs nicht funktionsfähig im Browser. Keine weiteren ungeprüften Modell-URLs veröffentlichen. Erst tatsächliche GLB-Dateien, Texturen, Animationen und Lizenz prüfen, lokal paketieren und Ladeerfolg verifizieren. Michelle standardmäßig mit Idle oder Samba statt T-Pose; Studio-HUD einklappbar. Noch offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
