@@ -150,6 +150,8 @@ V0.6: obige Mechaniken als vereinfachter Prototyp implementiert; JS-Syntax gepr�
 
 - Graphics 06: Asset-Download nutzt explizite API-Abhängigkeits-URLs vor relativen Pfaden, protokolliert fehlerhafte URLs, prüft Farbtexturen und lädt separate Holz-PBR-Texturen. Lokaler Ladepfad in graphics06.html. Graphics 05 Screenshot: 0 texturierte Materialien, 15 Ersatzfarben, HDR/Schatten sichtbar, 60 FPS; Workflow 152 meldete sechs HTTP 404. V6 Download/Rendering noch unbestätigt; Hauptspiel unverändert.
 
+- Graphics 09: Multitouch Orbit/Zoom/Pan und nähere Figurenansicht im Lab; Nutzer wünscht futuristische spacige menschliche Helden und Schurken statt normaler Kleidung. Konzeptbilder getrennt von rigged 3D-Assets; finale Modelle noch offen. Deployment und Touch-Test offen.
+
 ## Arbeitsweise
 Zuerst diesen Beschlussstand und relevanten Code lesen. Änderungen zunächst im Chat diskutieren und laufend ausschließlich die README als Arbeitsstand aktualisieren (Dokumentationscommit ist erlaubt; kein Spielcode-Commit ohne ausdrückliche Versionsfreigabe). Bei Freigabe Code, README und CHANGELOG aktualisieren. Primär den aktuellen Beschlussstand und die offenen Punkte lesen; ältere Chats nur bei konkreten Lücken heranziehen. Beschlüsse, Implementierung und Tests trennen.
 
