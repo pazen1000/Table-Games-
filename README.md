@@ -15,6 +15,8 @@
 - Steine prallen bis zu fünfmal auf und hinterlassen begehbare Splitter; intakte Tischplatte darf nicht durchtunnelt werden. Helle Tischplatte und kontrastierende Kanten.
 
 ## Implementierungsstand
+V0.19 integration preview: V0.18 gameplay retained; Michelle eight shared-model color variants, Soldier, sequential name-confirmation intro with available dance/idle clips, GLTF props mapped to existing physics bodies, wood material from table asset, HDR and shadows. Only selected props replaced; no full room reconstruction, unique dances, verified clothing masks, full tactical AI, phase optimization or standalone Rapier migration. Runtime and deployment unverified; fallback assets possible.
+
 V0.18: doubled ground speeds, approved 20/4/25 jump parameters, object structure damage ×3 and fragments, extra mine with manual or round-end detonation and 2×2 tile removal, CPU ballistic shot checks and replanning heuristic. Syntax checked only; runtime, destruction balance, mine placement, AI navigation, FPS and deployment unverified. Full pathfinding, progressive fracture geometry and high quality graphics remain open.
 
 V0.17: default avatar 4 cm, menu 3–30 cm; independent run speed 65/130/200 cm/s default 130, CPU same, budget unchanged; fixed projectile size and avatar mass for knockback consistency; additional procedural cutlery and cookies; visible impact ring and vertical beam. Syntax checked; actual movement, impact prediction, small avatar collision and FPS unverified. External graphics assets remain open.
